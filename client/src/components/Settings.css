@@ -1,0 +1,117 @@
+.settings-page {
+  padding: 10px 0 30px;
+}
+
+.settings-heading {
+  margin-bottom: 25px;
+}
+
+.settings-heading h2 {
+  font-size: 28px;
+  margin: 8px 0;
+}
+
+.settings-heading p {
+  color: #858ba0;
+}
+
+.settings-card {
+  background: white;
+  border: 1px solid #e8eaf1;
+  border-radius: 15px;
+  padding: 22px;
+  margin-bottom: 17px;
+}
+
+.settings-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #7560c7;
+  margin-bottom: 20px;
+}
+
+.settings-title h3 {
+  color: #30364b;
+  margin: 0 0 5px;
+  font-size: 16px;
+}
+
+.settings-title p {
+  color: #9297a8;
+  margin: 0;
+  font-size: 12px;
+}
+
+.settings-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.settings-avatar {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeeaff;
+  color: #7560c7;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.settings-profile strong {
+  color: #30364b;
+}
+
+.settings-profile p {
+  color: #9297a8;
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+.settings-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: #454b60;
+  font-size: 14px;
+}
+
+.settings-option select,
+.settings-option input {
+  border: 1px solid #e0e2eb;
+  border-radius: 9px;
+  padding: 10px 12px;
+  background: white;
+  color: #30364b;
+  outline: none;
+}
+
+.settings-option input {
+  width: 110px;
+}
+
+.settings-description {
+  color: #9297a8;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+.settings-save {
+  margin-top: 5px;
+}
+
+.settings-option button:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+@media (max-width: 600px) {
+  .settings-option {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
